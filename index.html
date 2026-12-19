@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIDive: soporte</title>
+<style>
+  :root { --fondo:#0F6B5A; --ficha:#EEF5F3; --acento:#EE5B2B; --tinta:#041E19; --suave:#6D7C7A; }
+  @media (prefers-color-scheme: dark) { :root { --fondo:#0E1418; --ficha:#031310; --acento:#F38F6F; --tinta:#E8EEF2; --suave:#9AAAB8; } }
+  body { margin:0; background:var(--fondo); color:var(--tinta); font:17px/1.6 -apple-system, system-ui, sans-serif; }
+  main { max-width:680px; margin:32px auto; padding:0 16px; }
+  .ficha { background:var(--ficha); border-radius:10px; padding:24px 24px 32px; }
+  h1 { font:600 28px/1.2 -apple-system, system-ui, sans-serif; margin:0 0 12px; padding-bottom:12px; border-bottom:2px solid var(--acento); letter-spacing:-.02em; }
+  h2 { font:600 19px/1.3 -apple-system, system-ui, sans-serif; margin:28px 0 6px; }
+  p, li { margin:0 0 10px; }
+  .meta { color:var(--suave); font-size:15px; }
+  a { color:var(--acento); }
+</style>
+</head>
+<body>
+<main>
+<div class="ficha">
+<h1>AIDive</h1>
+<p>Maneja tu iPhone con IA local. AIDive entiende la pantalla que compartes, arma un plan paso a paso y lo ejecuta contigo con pausa y confirmación.</p>
+<h2>Soporte</h2>
+<p>Si tienes un problema o una sugerencia, escribe en <a href="https://github.com/luishueicha/aidive/issues">github.com/luishueicha/aidive/issues</a>. Indica el modelo de iPhone y la versión de iOS.</p>
+<h2>¿AIDive controla otras apps por sí sola?</h2>
+<p>No. iOS no permite que una app mueva el puntero de otras apps. AIDive incluye Práctica y Modo guía funcionales sin hardware; para el modo Auto se conecta a un puente Bluetooth AIDive (ESP32) que actúa como mouse y teclado para AssistiveTouch.</p>
+<h2>¿Necesito Apple Intelligence?</h2>
+<p>No. AIDive usa Foundation Models en el dispositivo cuando Apple Intelligence está disponible y, si no, un planificador local de reglas deterministas. Visión, OCR y voz también funcionan en el iPhone.</p>
+<h2>¿Qué pasa con mi pantalla y mi micrófono?</h2>
+<p>Se usan solo durante la sesión activa. El texto reconocido por Vision, la voz local y la planificación ocurren en tu iPhone; no se guardan capturas ni audio.</p>
+<h2>¿Puedo cancelar AIDive Pro?</h2>
+<p>Sí. Puedes gestionar o cancelar la suscripción en Ajustes > Apple ID > Suscripciones al menos 24 horas antes del fin del período. El plan semanal incluye 3 días de prueba gratis.</p>
+<h2>Privacidad</h2>
+<p><a href="privacidad/">Política de privacidad</a></p>
+</div>
+</main>
+</body>
+</html>
